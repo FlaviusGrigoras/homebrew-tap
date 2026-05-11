@@ -5,20 +5,20 @@
 class Xport < Formula
   desc "XPort TCP tunneling tool"
   homepage "https://github.com/flaviusgrigoras/xport"
-  version "0.1.0"
+  version "0.1.2"
 
   on_macos do
     on_intel do
-      url "https://github.com/FlaviusGrigoras/XPort/releases/download/v0.1.0/xport_Darwin_x86_64.tar.gz"
-      sha256 "748b81e88db5000ead7cc57093ebd3f30a7d2c171a2cae5aa428cde0ba433a40"
+      url "https://github.com/flaviusgrigoras/homebrew-tap/releases/download/v0.1.2/xport_Darwin_x86_64.tar.gz"
+      sha256 "57dce27364d4b32118ba8e9063608b4d4f2c78fdebf495f9f31f546f90b49224"
 
       def install
         bin.install "xport"
       end
     end
     on_arm do
-      url "https://github.com/FlaviusGrigoras/XPort/releases/download/v0.1.0/xport_Darwin_arm64.tar.gz"
-      sha256 "63819a8ae9cb163d6067299221cb30564d667a3d2745610feca03ccd7e7634c4"
+      url "https://github.com/flaviusgrigoras/homebrew-tap/releases/download/v0.1.2/xport_Darwin_arm64.tar.gz"
+      sha256 "c72b70a19e61b5b3b3dd6c27fe37229a32956b8f854acee19956b0c67f545f85"
 
       def install
         bin.install "xport"
@@ -29,8 +29,8 @@ class Xport < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/FlaviusGrigoras/XPort/releases/download/v0.1.0/xport_Linux_x86_64.tar.gz"
-        sha256 "12ef4522ff9c563709f1ccadb0a8f4829ac896bd9a7627ca33d3828723da4c58"
+        url "https://github.com/flaviusgrigoras/homebrew-tap/releases/download/v0.1.2/xport_Linux_x86_64.tar.gz"
+        sha256 "a02b19fa7039f8578b767f37793f94e34ce5238b4d5c53276859806e84273579"
 
         def install
           bin.install "xport"
@@ -39,8 +39,8 @@ class Xport < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/FlaviusGrigoras/XPort/releases/download/v0.1.0/xport_Linux_arm64.tar.gz"
-        sha256 "395f995900a19a100d100bb61b3447ad9665b48b7769681f43b83c9270f61bb9"
+        url "https://github.com/flaviusgrigoras/homebrew-tap/releases/download/v0.1.2/xport_Linux_arm64.tar.gz"
+        sha256 "7769551e3af56678a2e79831ffbef7d6d158b7f2d2ffea977cd09f217964b8a5"
 
         def install
           bin.install "xport"
