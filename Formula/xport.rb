@@ -5,20 +5,20 @@
 class Xport < Formula
   desc "XPort TCP tunneling tool"
   homepage "https://github.com/flaviusgrigoras/xport"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     on_intel do
-      url "https://github.com/flaviusgrigoras/homebrew-tap/releases/download/v0.1.2/xport_Darwin_x86_64.tar.gz"
-      sha256 "57dce27364d4b32118ba8e9063608b4d4f2c78fdebf495f9f31f546f90b49224"
+      url "https://github.com/flaviusgrigoras/homebrew-tap/releases/download/v0.1.3/xport_Darwin_x86_64.tar.gz"
+      sha256 "4559ba0df06424af88bd4c54ab84f1bf074494468047b314a3ba07fe042f0358"
 
       def install
         bin.install "xport"
       end
     end
     on_arm do
-      url "https://github.com/flaviusgrigoras/homebrew-tap/releases/download/v0.1.2/xport_Darwin_arm64.tar.gz"
-      sha256 "c72b70a19e61b5b3b3dd6c27fe37229a32956b8f854acee19956b0c67f545f85"
+      url "https://github.com/flaviusgrigoras/homebrew-tap/releases/download/v0.1.3/xport_Darwin_arm64.tar.gz"
+      sha256 "83d9b89a01289db5e96e9ab8b65e4a78d619fd3d8b5467d0601f5b0d6d341924"
 
       def install
         bin.install "xport"
@@ -29,8 +29,8 @@ class Xport < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/flaviusgrigoras/homebrew-tap/releases/download/v0.1.2/xport_Linux_x86_64.tar.gz"
-        sha256 "a02b19fa7039f8578b767f37793f94e34ce5238b4d5c53276859806e84273579"
+        url "https://github.com/flaviusgrigoras/homebrew-tap/releases/download/v0.1.3/xport_Linux_x86_64.tar.gz"
+        sha256 "3bbf71bf5ca8b0ae29284c0703be36f968057c3676a7ee5c8919a6ba85ad66a1"
 
         def install
           bin.install "xport"
@@ -39,8 +39,8 @@ class Xport < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/flaviusgrigoras/homebrew-tap/releases/download/v0.1.2/xport_Linux_arm64.tar.gz"
-        sha256 "7769551e3af56678a2e79831ffbef7d6d158b7f2d2ffea977cd09f217964b8a5"
+        url "https://github.com/flaviusgrigoras/homebrew-tap/releases/download/v0.1.3/xport_Linux_arm64.tar.gz"
+        sha256 "2a0ccaa9407b71e902c7b4cca4e7f024ba61f24eeae5d3dd974cf4699e444e5b"
 
         def install
           bin.install "xport"
